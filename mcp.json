@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "grok-imagine-3": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:BeatAPI/grok-imagine-3-mcp"
+      ],
+      "env": {
+        "BEATAPI_API_KEY": "sk-your-beatapi-key"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "grok-imagine-3-mcp",
+  "description": "BeatAPI MCP server for Grok Imagine 3 (grok-imagine-video-1.5) in Cursor, Claude, Windsurf, and any MCP client.",
+  "version": "1.1.0",
+  "author": {
+    "name": "BeatAPI",
+    "url": "https://beatapi.io"
+  },
+  "homepage": "https://beatapi.io/grok-imagine-video-1.5-api",
+  "repository": "https://github.com/BeatAPI/grok-imagine-3-mcp",
+  "license": "MIT",
+  "categories": [
+    "AI",
+    "Video Generation",
+    "MCP"
+  ]
+}
