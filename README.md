@@ -18,7 +18,7 @@
 Production-ready **TypeScript Model Context Protocol (MCP) server** for **Grok Imagine 3 / Grok Imagine** on BeatAPI (`POST /v1/videos/tasks`, default model `grok-imagine-video-1.5`). Supports both **stdio** (Claude Desktop, Claude Code, Cursor, Windsurf, Cline, Glama) and **Streamable HTTP** (`/mcp`) with built-in `Idempotency-Key` protection, local file uploads via `POST /v1/files`, and zero-key offline pricing inspection.
 
 - **Model Page & Docs:** [beatapi.io/grok-imagine-video-1.5-api](https://beatapi.io/grok-imagine-video-1.5-api)
-- **Official Launch & SDK 3.8.0 Guide:** [Grok Imagine Video 1.5 API Guide & Pricing on BeatAPI](https://beatapi.io/blog/grok-imagine-video-1-5-api)
+- **In-Depth Guide & Benchmarks:** [Grok Imagine Video 1.5 API Guide & Pricing on BeatAPI](https://beatapi.io/blog/grok-imagine-video-1-5-api)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
@@ -78,7 +78,7 @@ Failed or moderation-blocked jobs are refunded automatically on BeatAPI. Pay-as-
   "mcpServers": {
     "grok-imagine-3": {
       "command": "npx",
-      "args": ["-y", "github:BeatAPI/grok-imagine-3-mcp"],
+      "args": ["-y", "@beatapi/grok-imagine-3-mcp"],
       "env": {
         "BEATAPI_API_KEY": "sk-your-beatapi-key"
       }
@@ -90,7 +90,7 @@ Failed or moderation-blocked jobs are refunded automatically on BeatAPI. Pay-as-
 ### 2. Claude Code CLI
 
 ```bash
-claude mcp add grok-imagine-3 -e BEATAPI_API_KEY=sk-your-beatapi-key -- npx -y github:BeatAPI/grok-imagine-3-mcp
+claude mcp add grok-imagine-3 -e BEATAPI_API_KEY=sk-your-beatapi-key -- npx -y @beatapi/grok-imagine-3-mcp
 ```
 
 ### 3. Run Locally from Source (stdio & Streamable HTTP)
